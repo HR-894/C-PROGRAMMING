@@ -1,4 +1,6 @@
-# C-NOTES
+<div align="center">
+  <img src="./assets/readme-c-notes.svg" alt="C-NOTES animated 3D banner" width="100%">
+</div>
 
 A collection of C programming course material: theory notes, practice
 questions, practical laboratory programs, and the matching unit PDFs.

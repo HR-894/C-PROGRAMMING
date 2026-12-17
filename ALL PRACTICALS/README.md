@@ -1,4 +1,6 @@
-# C Programming Practicals
+<div align="center">
+  <img src="../assets/readme-practical.svg" alt="C Programming Practicals animated 3D banner" width="100%">
+</div>
 
 Each numbered `.c` file is a standalone program. Compile and run one file at a
 time; these are not intended to be linked together.

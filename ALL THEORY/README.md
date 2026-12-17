@@ -1,4 +1,6 @@
-# C Programming Theory Notes
+<div align="center">
+  <img src="../assets/readme-theory.svg" alt="C Programming Theory Notes animated 3D banner" width="100%">
+</div>
 
 Six standalone unit notes, organized to match the course outline. Each unit
 includes core concepts, syntax, small examples, and common mistakes to review.

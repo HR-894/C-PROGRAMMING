@@ -1,4 +1,6 @@
-# C Programming Questions
+<div align="center">
+  <img src="../assets/readme-questions.svg" alt="C Programming Questions animated 3D banner" width="100%">
+</div>
 
 This directory contains 50 standalone C programs. File names are numbered in
 the suggested study order and are suitable for compilation and practice one at
